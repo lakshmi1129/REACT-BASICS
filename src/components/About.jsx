@@ -33,7 +33,7 @@ function About() {
 
   return (
     <div className='container my-5'>
-      <h1>React Features</h1>
+      <h1>React Features- add</h1>
       <ol>
         {
           features.map((value,index)=>(
